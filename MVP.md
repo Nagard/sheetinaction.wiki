@@ -5,7 +5,7 @@ Wikipedia
 
 **Erste Version:**
 
-
+**Clientseite**
 
 Landingpage:
 file:///E:/Projekte/googlesheetACCESS/my-todolist/sheetInAction/**index.html**
@@ -16,5 +16,5 @@ darin ist ein Link zu
 
 **sheet.html**?gsheet=1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI&titel=SheetInAction
 
-
+**Serverseite**
 
