@@ -5,16 +5,10 @@ Wikipedia
 
 **Erste Version:**
 
-**Clientseite**
+LandingPage 
 
-Landingpage:
-file:///E:/Projekte/googlesheetACCESS/my-todolist/sheetInAction/**index.html**
+Link zur Demoseite
 
-oder Github./…./../sheetInAction/**index.html**
+Hinweise wie man eigene GoogleSheet-Seite anlegt und integriert
 
-darin ist ein Link zu 
-
-**sheet.html**?gsheet=1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI&titel=SheetInAction
-
-**Serverseite**
-
+Rest-API ist auf Heroku gehostet
