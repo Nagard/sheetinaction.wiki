@@ -5,16 +5,14 @@ Wikipedia
 
 **Erste Version:**
 
-LandingPage auf GitHub
+* LandingPage auf GitHub
 
-Link zur Demoseite
+* Link zur Demoseite
 
-Hinweise wie man eigene GoogleSheet-Seite anlegt und integriert
+* Hinweise wie man eigene GoogleSheet-Seite anlegt und integriert
 
-Sheet-Aufbau:
+* Sheet-Aufbau: Kategorie, Thema, Details, Bildlink
 
-Kategorie, Thema, Details, Bildlink
+* Frontendseite listet die Sheetzeilen, macht sie suchbar und nach Kategorien filterbar
 
-Frontendseite listet die Sheetzeilen, macht sie suchbar und nach Kategorien filterbar
-
-Rest-API ist auf Heroku gehostet
+* Rest-API ist auf Heroku gehostet
