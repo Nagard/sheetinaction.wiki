@@ -1,22 +1,22 @@
 **Clientseite**
 
-Landingpage:
-file:///E:/Projekte/googlesheetACCESS/my-todolist/sheetInAction/**index.html**
+* Landingpage:
+* file:///E:/Projekte/googlesheetACCESS/my-todolist/sheetInAction/**index.html**
 
-oder Github./…./../sheetInAction/**index.html**
+* oder Github./…./../sheetInAction/**index.html**
 
-darin ist ein Link zu 
+* darin ist ein Link zu 
 
-**sheet.html**?gsheet=1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI&titel=SheetInAction
+* **sheet.html**?gsheet=1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI&titel=SheetInAction
 
 
-Technologien:
+* Technologien:
 
-HTML, Javascript , jQuery 
+* HTML, Javascript , jQuery 
 
-Host:
+* Host:
 
-lokal oder Github
+* lokal oder Github
 
 **Serverseite**
 
