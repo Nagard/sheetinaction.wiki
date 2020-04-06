@@ -5,7 +5,7 @@ Wikipedia
 
 **Erste Version:**
 
-LandingPage 
+LandingPage auf GitHub
 
 Link zur Demoseite
 
