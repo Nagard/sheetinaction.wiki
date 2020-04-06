@@ -5,7 +5,7 @@ Wikipedia
 
 **Erste Version:**
 
-* LandingPage auf GitHub
+* LandingPage auf GitHub  
 
 * Link zur Demoseite
 
@@ -16,3 +16,5 @@ Wikipedia
 * Frontendseite listet die Sheetzeilen, macht sie suchbar und nach Kategorien filterbar
 
 * Rest-API ist auf Heroku gehostet
+
+Technische Details siehe Architekur
