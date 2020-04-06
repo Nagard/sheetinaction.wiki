@@ -1,1 +1,2 @@
-Text for MVP
+_Ein Minimum Viable Product (MVP), wörtlich ein „minimal überlebensfähiges Produkt“, ist die erste minimal funktionsfähige Iteration eines Produkts, das entwickelt werden muss, um mit minimalem Aufwand den Kunden-, Markt- oder Funktionsbedarf zu decken und handlungsrelevantes Feedback zu gewährleisten._
+Wikipedia
