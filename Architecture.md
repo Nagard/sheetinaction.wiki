@@ -9,7 +9,7 @@
 
 * **sheet.html**?gsheet=1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI&titel=SheetInAction
 
-* ruft cook2.js
+* ruft **cook2.js**
 
 * Technologien:
 
@@ -27,7 +27,7 @@
 
 * GET-Request liefert JSON
 
-* https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI
+* **https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI**
 
 * gehostet auf Heroku
 
