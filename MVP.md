@@ -11,4 +11,10 @@ Link zur Demoseite
 
 Hinweise wie man eigene GoogleSheet-Seite anlegt und integriert
 
+Sheet-Aufbau:
+
+Kategorie, Thema, Details, Bildlink
+
+Frontendseite listet die Sheetzeilen, macht sie suchbar und nach Kategorien filterbar
+
 Rest-API ist auf Heroku gehostet
