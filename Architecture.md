@@ -19,8 +19,11 @@ Host:
 lokal oder Github
 
 **Serverseite**
+
 Restservice
+
 REST-API
+
 GET-Request liefert JSON
 
 https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI
