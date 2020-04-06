@@ -20,17 +20,17 @@
 
 **Serverseite**
 
-Restservice
+* Restservice
 
-REST-API
+* REST-API
 
-GET-Request liefert JSON
+* GET-Request liefert JSON
 
-https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI
+* https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI
 
-gehostet auf Heroku
+* gehostet auf Heroku
 
-nodejs, google-sheet api 
+* nodejs, google-sheet api 
 
-**sheet2web.js**
+* **sheet2web.js**
 
