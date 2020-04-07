@@ -55,4 +55,9 @@ https://levelup.gitconnected.com/google-sheets-api-tutorial-with-javascript-588f
 
 https://codepen.io/r3hab/pen/GBdXEq
 
+# searchable and sortable card
+https://www.codeply.com/go/KvTSAFv2bv/bootstrap-filter-and-sort-cards-with-jquery
+
+
+
 
