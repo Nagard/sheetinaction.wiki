@@ -14,6 +14,7 @@ https://sheet.best/#pricing
 
 https://sheetsu.com/use-cases/
 
+https://sheetsu.com/pricing
 
 # JS Beispiel
 https://www.youtube.com/watch?v=V1Fqv8sGqWk
