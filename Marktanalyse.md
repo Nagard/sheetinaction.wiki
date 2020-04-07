@@ -58,6 +58,7 @@ https://codepen.io/r3hab/pen/GBdXEq
 # searchable and sortable card
 https://www.codeply.com/go/KvTSAFv2bv/bootstrap-filter-and-sort-cards-with-jquery
 
+# https://www.digitalocean.com/community/tutorials/how-to-build-custom-pagination-with-react
 
 
 
