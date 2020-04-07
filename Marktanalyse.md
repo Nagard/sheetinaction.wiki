@@ -20,6 +20,8 @@ https://sheetsu.com/pricing
 
 https://sheetdb.io/
 
+https://sheetdb.io/pricing
+
 # JS Beispiel
 https://www.youtube.com/watch?v=V1Fqv8sGqWk
 
