@@ -4,6 +4,8 @@ Folgende Anbieter haben ähnliche Angebote.
 
 https://www.sheet2site.com/
 
+https://www.sheet2site.com/docs/
+
 
 # Sheety
 https://sheety.co/
