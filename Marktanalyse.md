@@ -60,5 +60,7 @@ https://www.codeply.com/go/KvTSAFv2bv/bootstrap-filter-and-sort-cards-with-jquer
 
 # https://www.digitalocean.com/community/tutorials/how-to-build-custom-pagination-with-react
 
+# bootstrap datatables
 
+https://datatables.net/examples/styling/bootstrap4
 
