@@ -22,7 +22,11 @@ https://sheetdb.io/
 
 https://sheetdb.io/pricing
 
-# JS Beispiel
+# JS Beispiel 1
 https://www.youtube.com/watch?v=V1Fqv8sGqWk
 
 https://github.com/momander/serverlesstoolbox/blob/master/rest-api-sheet/index.js
+
+#JS Beispiel 2
+
+https://levelup.gitconnected.com/google-sheets-api-tutorial-with-javascript-588f581aa1d9
