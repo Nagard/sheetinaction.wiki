@@ -66,4 +66,9 @@ https://datatables.net/examples/styling/bootstrap4
 
 # Cards Examples
 
-https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/html/ltr/vertical-menu-template/card-bootstrap.html#
+https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/html/ltr/vertical-menu-template/card-bootstrap.html
+
+
+# Cards Example 2
+
+https://bootswatch.com/cosmo/
