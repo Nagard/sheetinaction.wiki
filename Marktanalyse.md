@@ -50,3 +50,9 @@ https://github.com/momander/serverlesstoolbox/blob/master/rest-api-sheet/index.j
 # JS Beispiel 2
 
 https://levelup.gitconnected.com/google-sheets-api-tutorial-with-javascript-588f581aa1d9
+
+# searchable cards
+
+https://codepen.io/r3hab/pen/GBdXEq
+
+
