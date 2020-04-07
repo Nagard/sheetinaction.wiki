@@ -16,6 +16,10 @@ https://sheetsu.com/use-cases/
 
 https://sheetsu.com/pricing
 
+# sheetdb.io
+
+https://sheetdb.io/
+
 # JS Beispiel
 https://www.youtube.com/watch?v=V1Fqv8sGqWk
 
