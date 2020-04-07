@@ -10,6 +10,10 @@ https://sheet.best/
 
 https://sheet.best/#pricing
 
+# Sheetsu
+
+https://sheetsu.com/use-cases/
+
 
 # JS Beispiel
 https://www.youtube.com/watch?v=V1Fqv8sGqWk
