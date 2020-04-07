@@ -1,4 +1,7 @@
-Die Library google-sheet ist aktuell auf Jodler.
+Die Library google-sheet deprecated. 
+Last date 30.09.2020 
+
+Habe es aber agepasst und ist aktuell auf Jodler.
 
 Migrate google sheet api to version 3
 
