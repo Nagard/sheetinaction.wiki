@@ -6,6 +6,10 @@ https://www.sheet2site.com/
 
 https://www.sheet2site.com/docs/
 
+# glide
+
+https://www.glideapps.com/
+
 # sheet api
 
 https://sheetapi.co/
