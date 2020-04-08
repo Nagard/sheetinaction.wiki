@@ -19,9 +19,9 @@ After logging in, click the "+" button in the top right and submit the product's
 
 **Status** - If the product is still in beta, or not fully released yet, you can select the option to indicate that it is not available yet.
 
-**Gallery **- The recommended size for images in the gallery is 635x380. You can upload multiple images to the gallery at once. Once the images have been uploaded, you can also drag and drop to re-order them. The gallery will need 2+ images before it is viewable. 
+**Gallery**- The recommended size for images in the gallery is 635x380. You can upload multiple images to the gallery at once. Once the images have been uploaded, you can also drag and drop to re-order them. The gallery will need 2+ images before it is viewable. 
 
-**YouTube video **- For videos, only YouTube links are supported. They will also need to be the full URL. Shorted links will not load.
+**YouTube video**- For videos, only YouTube links are supported. They will also need to be the full URL. Shorted links will not load.
 
 **Description** - This is where you can give more information about what the product is and/or does within 260 characters.
 
