@@ -1,6 +1,5 @@
-Mögliche Use Cases von SheetInAction
+Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
-# User
 
 **Firmen Allgemein**
 
