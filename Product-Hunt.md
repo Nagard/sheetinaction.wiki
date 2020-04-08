@@ -1,5 +1,8 @@
 https://help.producthunt.com/en/articles/479557-how-to-post-a-product
 
+https://previewhunt.com/
+
+
 To post a product on Product Hunt, you'll need a personal account. Newly created accounts will need to wait 1 week before gaining access to post. This is a great time to familiarize yourself with Product Hunt and prepare for your launch!
 Feel free to post your own product! It's not necessary to have someone else post it for you. In fact, posting it yourself gives you full control over the launch.
 
