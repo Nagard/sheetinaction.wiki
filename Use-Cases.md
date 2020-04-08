@@ -20,6 +20,8 @@ Mögliche Use Cases von SheetInAction
 
 * Linksammlung
 
+* Einkaufsgemeinschaft
+
 **Startups in Frühphase**
 
 
