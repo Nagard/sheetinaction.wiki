@@ -3,36 +3,37 @@ Mögliche Use Cases von SheetInAction
 # User
 
 **Firmen Allgemein**
-Onboarding 
 
-Beschreibungen
+O* nboarding 
 
-Menü Kantine 
+* Beschreibungen
+
+* Menü Kantine 
 
 **Privatpersonen**
 
-Todoverwaltung
+* Todoverwaltung
 
-Einkaufsliste
+* Einkaufsliste
 
-Hochzeitstisch
+* Hochzeitstisch
 
-Linksammlung
+* Linksammlung
 
 **Startups in Frühphase**
 
 
 **Vereine**
 
-Events
+* Events
 
 **Restaurants**
 
-Menüliste
+* Menüliste
 
 
 **Lehrer**
 
-Ankündigungen
+* Ankündigungen
 
-Linksammlung
+* Linksammlung
