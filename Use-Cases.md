@@ -36,6 +36,12 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
 * Veranstaltungskalender
 
+* Seminarliste
+
+* Sonderangebote
+
+* Verleihplattform
+
 * Jobliste
 
 **Vereine**
