@@ -29,7 +29,7 @@ After logging in, click the "+" button in the top right and submit the product's
 
 **Product's Twitter account** - If you have a branded/company Twitter account for the product, you can add in a link to that account here.
 
-**First comment **- Be sure to kick off the conversation with a comment about the product!
+**First comment**- Be sure to kick off the conversation with a comment about the product!
 
 **Launch/Schedule** - If you're ready for the post to go live right away, you can select the 'Launch Now' option. The site operates on PST so your post will go live on the site according to PST. You can find more information about the scheduling option here.
 
