@@ -21,6 +21,13 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
 * Einkaufsgemeinschaft
 
+**Ferienwohnung Vermieter**
+
+* Onboarding 
+
+* Restaurantliste
+
+
 **Startups in Frühphase**
 
 * MVP erstellen
