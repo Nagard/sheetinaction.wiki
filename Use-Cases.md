@@ -24,6 +24,7 @@ Mögliche Use Cases von SheetInAction
 
 **Startups in Frühphase**
 
+* MVP erstellen
 
 **Vereine**
 
