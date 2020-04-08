@@ -4,7 +4,7 @@ Mögliche Use Cases von SheetInAction
 
 **Firmen Allgemein**
 
-O* nboarding 
+**Onboarding **
 
 * Beschreibungen
 
