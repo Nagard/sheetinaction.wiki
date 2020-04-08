@@ -11,6 +11,8 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
 **Privatpersonen**
 
+* Portfolio
+
 * Todoverwaltung
 
 * Einkaufsliste
