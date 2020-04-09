@@ -43,7 +43,8 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 **Viele Datenlieferanten**
 * Eventliste		
 * Seminarangebote 		
-* Normale Webseite		
+* Normale Webseite	
+* Albert Schweizer Events	
 
 
 **WebViews**
