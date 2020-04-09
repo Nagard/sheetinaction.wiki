@@ -63,12 +63,10 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
 * Linksammlung
 
-----------------
-
-**Viele Datenliefernaten**
+**Viele Datenlieferanten**
 	
 * Eventliste		
-* 		
+	
 * Seminarangebote 		
-* 	
+ 	
 * Normale Webseite		
