@@ -70,3 +70,8 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 * Seminarangebote 		
  	
 * Normale Webseite		
+
+
+**WebViews**
+* Buchhaltungs 
+* Finanzplanung
