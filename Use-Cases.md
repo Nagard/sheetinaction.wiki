@@ -44,7 +44,7 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 * Eventliste		
 * Seminarangebote 		
 * Normale Webseite	
-* Jochen Schweizer Events	
+* Erlebnis Events	
 
 
 **WebViews**
