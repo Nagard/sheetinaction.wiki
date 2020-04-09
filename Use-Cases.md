@@ -46,6 +46,8 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 
 * Jobliste
 
+* Gartenhäuser https://www.dwellito.com
+
 **Vereine**
 
 * Events
