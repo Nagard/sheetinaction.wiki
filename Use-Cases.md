@@ -51,3 +51,7 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 **WebViews**
 * Buchhaltung
 * Finanzplanung
+
+**Master Slave Konzepte **
+* Offen
+* Verdeckt
