@@ -26,6 +26,7 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 * Seminarliste
 * Sonderangebote
 * Verleihplattform
+* Vermietungsplattform
 * Jobliste
 * Gartenhäuser https://www.dwellito.com
 
