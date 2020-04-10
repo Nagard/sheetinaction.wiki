@@ -9,6 +9,8 @@ https://themeforest.net/item/work-stock-job-board-html-template/26174910
 
 https://demos.creative-tim.com/light-bootstrap-dashboard-pro-react/#/admin/dashboard
 
+https://coreui.io/react/demo/#/dashboard
+
 
 # Artikel und eigene Beispiele:
 Einfaches GridBeispiel
