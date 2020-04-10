@@ -11,6 +11,8 @@ Einfaches GridBeispiel
 
 E:\Projekte\GridLayout2\GridExample.html
 
+Adaption aus https://gridbyexample.com/resources/
+
 
 
 
