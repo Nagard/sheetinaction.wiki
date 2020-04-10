@@ -8,13 +8,14 @@ https://themeforest.net/item/gridlove-creative-grid-style-news-magazine-wordpres
 https://themeforest.net/item/work-stock-job-board-html-template/26174910
 
 
-# Eigene Beispiele:
+# Artikel und eigene Beispiele:
 Einfaches GridBeispiel
 
 E:\Projekte\GridLayout2\GridExample.html
 
 Adaption aus https://gridbyexample.com/resources/
 
+https://css-tricks.com/complete-guide-table-element/
 
 
 
