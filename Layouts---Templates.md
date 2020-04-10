@@ -7,6 +7,8 @@ https://themeforest.net/item/gridlove-creative-grid-style-news-magazine-wordpres
 
 https://themeforest.net/item/work-stock-job-board-html-template/26174910
 
+https://demos.creative-tim.com/light-bootstrap-dashboard-pro-react/#/admin/dashboard
+
 
 # Artikel und eigene Beispiele:
 Einfaches GridBeispiel
