@@ -55,3 +55,9 @@ Mögliche User und deren Use Cases, die von SheetInAction profitieren können.
 **Master Slave Konzepte**
 * Offen
 * Verdeckt
+
+**Eigene Umsetzung**
+* Seminarrestplatzbörse
+* Künstlerplattform
+* Portal für Face to Face Onlinetrainings im Bereich Softwareentwicklung
+
