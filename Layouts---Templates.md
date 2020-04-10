@@ -5,6 +5,8 @@ https://themeforest.net/item/listly-directory-listings-html-template/26188567?_g
 
 https://themeforest.net/item/gridlove-creative-grid-style-news-magazine-wordpress-theme/17990371
 
+https://themeforest.net/item/work-stock-job-board-html-template/26174910
+
 
 # Eigene Beispiele:
 Einfaches GridBeispiel
