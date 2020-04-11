@@ -1,9 +1,11 @@
-Anforderung
+# Anforderung
 
 Card basierendes "Ant-Design React"-Lösung integrieren mit SheetInAction.
 
-Daten aus SheetInAction
+# Daten aus SheetInAction
+https://docs.google.com/spreadsheets/d/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI/edit#gid=265638428
 
+kategorie,thema,details,bildlink
 
 **Rest-API**
 https://jodler.herokuapp.com/cook/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI
