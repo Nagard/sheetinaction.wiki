@@ -3,6 +3,8 @@ Folgende Anbieter haben ähnliche Angebote.
 # appsheet
 https://www.appsheet.com/
 
+Hier gibt es viele Beispiele, die in Google Sheets überführbar wären
+
 # sheet2site
 
 https://www.sheet2site.com/
