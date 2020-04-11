@@ -1,6 +1,11 @@
 # Anforderung
 
-Card basierendes "Ant-Design React"-Lösung integrieren mit SheetInAction.
+ "Ant-Design React"-Lösung integrieren mit SheetInAction.
+
+**Varianten**
+* Card 
+* Dashboard
+
 
 # Daten aus SheetInAction
 https://docs.google.com/spreadsheets/d/1M5_n6JZT8KjAjJLuy429AsSAcpyqTc2sKztEBJtoUZI/edit#gid=265638428
