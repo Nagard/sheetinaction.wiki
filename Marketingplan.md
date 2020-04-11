@@ -18,6 +18,7 @@
 
 # Artikel 
 https://www.magazintraining.com/den-markt-verstehen-lernen/
+hervorrangendes Interview in dem die Business Factory vorgestellt wird
 
 
 # Verkaufs-Funnel
