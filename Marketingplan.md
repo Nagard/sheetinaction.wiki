@@ -1,7 +1,8 @@
 # Positionierung
-* Experte für nocode Lösungen
+* Experte für low code & no code Lösungen
 
 # Kanäle 
+* Eigenes Produkt wie Sheet2Microsite
 * Webseite Erstellung einer modernen Website von A bis Z.
 * PRINT DESIGN Flyer, Poster Visitenkarten und vieles mehr.
 * FUNNEL STRATEGIE vom Interessent zum Kunden.
