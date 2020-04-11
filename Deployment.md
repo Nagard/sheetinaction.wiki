@@ -1,0 +1,4 @@
+# GitHub
+E:\gitsheetinaction\sheetinaction>git .
+E:\gitsheetinaction\sheetinaction>git commit -m "first commit"
+E:\gitsheetinaction\sheetinaction>git push -u origin master
