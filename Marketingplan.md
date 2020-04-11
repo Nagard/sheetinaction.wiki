@@ -18,3 +18,18 @@
 
 # Artikel 
 https://www.magazintraining.com/den-markt-verstehen-lernen/
+
+
+# Verkaufs-Funnel
+Funnel ist das englische Wort für Trichter und bedeutet im Marketing soviel wie, „kalte“ Interessenten durch einen Ablauf verschiedener Schritte zu leiten mit dem Ziel auf der anderen Seite des Trichters kaufkräftige Kunden oder „warme“ Leads/Kontakte herauszubekommen.
+
+
+**Komponenten eines Funnels**
+Ein Funnel besteht in der Regel aus einer optimierten Werbeanzeige (beispielsweise Facebook Ads), einer oder mehrere Landing-Pages (kurze Websiten), einem unschlagbaren Angebot für den Kunden und einem Lead-Formular, welches eine Möglichkeit zum Listenaufbau (Email oder Facebook Messenger) darstellt.
+
+**Vorteile eines Funnels**
+Durch einen Funnel lässt sich der Wert eines Kunden drastisch steigern, im Vergleich zu einer simplen Werbeanzeige. Wir sorgen dafür, dass Ihre Kunden in Kauflaune kommen und Sie auch wirklich zum Abschluss gelangen. Außerdem können wir einem Kunden gleich mehrere Produkte/Services verkaufen und diese kaufbereiten Kunden mit einem zukünftigen Angebot wieder direkt kontaktieren ohne erneut für Werbung zu zahlen.
+
+
+Zusammenfassung
+Generell sind Verkaufs-Funnel für praktisch jedes Produkt und jeden Service möglich und sinnvoll. Wir empfehlen für die Strukturierung und Umsetzung eines Funnel-Systems immer einen Experten zu beauftragen. 
