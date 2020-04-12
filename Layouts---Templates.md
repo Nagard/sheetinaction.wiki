@@ -38,3 +38,4 @@ https://preview.pro.ant.design/dashboard/analysis
 
 https://preview.pro.ant.design/dashboard/monitor
 
+https://preview.pro.ant.design/dashboard/workplace
