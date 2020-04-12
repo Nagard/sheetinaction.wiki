@@ -28,5 +28,13 @@ https://preview.pro.ant.design/list/search/projects
 
 https://preview.pro.ant.design/list/search/applications
 
+https://preview.pro.ant.design/list/table-list
 
+https://preview.pro.ant.design/list/basic-list
+
+https://preview.pro.ant.design/list/card-list
+
+https://preview.pro.ant.design/dashboard/analysis
+
+https://preview.pro.ant.design/dashboard/monitor
 
